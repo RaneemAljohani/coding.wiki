@@ -1,5 +1,5 @@
 
 
 #Table of Content
-1.[functional](#heading-)
+1.[functional](#functional)
 2.[Task Oriented](#heading-2)
