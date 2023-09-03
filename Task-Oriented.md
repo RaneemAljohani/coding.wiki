@@ -15,5 +15,9 @@
 
 
 
-
-|         |           |
+|     sign    |    name       |
+| ----------- | ------------- |
+|    (+)      |   Addition    | 
+|    (-)      | Subtraction   |
+|    (X)      | Multiplication|
+|    (÷)      | Division      |
